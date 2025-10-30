@@ -1,0 +1,242 @@
+.locations-page {
+  padding: 40px 0;
+  min-height: 100vh;
+}
+
+.locations-hero {
+  text-align: center;
+  margin-bottom: 60px;
+  padding: 80px 0;
+  background: linear-gradient(135deg, rgba(0, 112, 74, 0.1) 0%, rgba(0, 168, 107, 0.1) 100%);
+  border-radius: 20px;
+}
+
+.locations-hero h1 {
+  font-size: 3rem;
+  font-weight: 700;
+  margin-bottom: 16px;
+  color: #1e1e1e;
+}
+
+.locations-hero p {
+  font-size: 1.25rem;
+  color: #6c757d;
+}
+
+.nearest-store {
+  margin-bottom: 80px;
+}
+
+.nearest-store h2,
+.all-locations h2,
+.location-features h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 32px;
+  color: #1e1e1e;
+}
+
+.nearest-card {
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  gap: 32px;
+  background: white;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+  border: 2px solid #00A86B;
+}
+
+.nearest-card img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+}
+
+.nearest-info {
+  padding: 32px;
+}
+
+.nearest-info h3 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: #1e1e1e;
+}
+
+.distance {
+  color: #00704A;
+  font-weight: 600;
+  font-size: 1.125rem;
+  margin-bottom: 24px;
+}
+
+.store-details,
+.location-details {
+  margin-bottom: 24px;
+}
+
+.detail-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+  color: #495057;
+}
+
+.detail-item svg {
+  color: #00704A;
+  flex-shrink: 0;
+}
+
+.locations-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 32px;
+  margin-bottom: 80px;
+}
+
+.location-card {
+  background: white;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.location-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+}
+
+.location-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.location-info {
+  padding: 24px;
+}
+
+.location-info h3 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 16px;
+  color: #1e1e1e;
+}
+
+.location-prompt {
+  background: linear-gradient(135deg, rgba(0, 112, 74, 0.1) 0%, rgba(0, 168, 107, 0.1) 100%);
+  border-radius: 16px;
+  padding: 40px;
+  margin-bottom: 60px;
+  text-align: center;
+}
+
+.location-prompt-content svg {
+  color: #00704A;
+  margin-bottom: 16px;
+}
+
+.location-prompt-content h3 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-bottom: 12px;
+  color: #1e1e1e;
+}
+
+.location-prompt-content p {
+  color: #6c757d;
+  margin-bottom: 24px;
+  max-width: 400px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.interactive-map {
+  margin-bottom: 80px;
+}
+
+.interactive-map h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 32px;
+  text-align: center;
+  color: #1e1e1e;
+}
+
+.interactive-map .map-container {
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.15);
+  border-radius: 16px;
+  overflow: hidden;
+  position: relative;
+}
+
+.interactive-map .map-container::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(45deg, transparent 49%, rgba(0, 112, 74, 0.1) 50%, transparent 51%);
+  pointer-events: none;
+  z-index: 1;
+}
+
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 32px;
+}
+
+.feature-item {
+  text-align: center;
+  padding: 32px 20px;
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+}
+
+.feature-item h3 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 12px;
+  color: #1e1e1e;
+}
+
+.feature-item p {
+  color: #6c757d;
+  line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+  .locations-hero h1 {
+    font-size: 2.5rem;
+  }
+  
+  .nearest-card {
+    grid-template-columns: 1fr;
+  }
+  
+  .nearest-card img {
+    height: 200px;
+  }
+  
+  .nearest-info {
+    padding: 24px;
+  }
+  
+  .locations-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .location-prompt {
+    padding: 24px;
+  }
+  
+  .interactive-map .map-container {
+    height: 300px;
+  }
+}
